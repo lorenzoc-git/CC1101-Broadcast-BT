@@ -1,0 +1,33 @@
+# OS
+.DS_Store
+Thumbs.db
+Desktop.ini
+
+# Editors
+.vscode/
+.idea/
+*.code-workspace
+
+# Arduino / ESP32 build output
+build/
+.pio/
+*.elf
+*.bin
+*.hex
+*.map
+
+# Python
+__pycache__/
+*.py[cod]
+.venv/
+venv/
+
+# Local audio. This sketch plays from the phone, and these files are large.
+*.mp3
+*.wav
+*.pcm
+*.flac
+*.ogg
+
+# Logs
+*.log
